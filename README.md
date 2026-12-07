@@ -12,10 +12,9 @@
 
 Reverse engineering дослідження APK `ua.gov.mriia.prod` — електронний щоденник «Мрія» МОН України. Декомпіляція, аналіз архітектури та три smali-патчі без root і Xposed.
 
-[![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/) [![minSdk](https://img.shields.io/badge/minSdk-32-orange?style=flat-square)](https://developer.android.com/about/versions/12) [![Version](https://img.shields.io/badge/version-2.4.1--google-blue?style=flat-square)](https://github.com/fan-world-me/mriia-patched/releases)
+[![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/) [![minSdk](https://img.shields.io/badge/minSdk-32-orange?style=flat-square)](https://developer.android.com/about/versions/12) [![Version](https://img.shields.io/badge/version-2.4.1--google-blue?style=flat-square)](https://github.com/fan-world-me/mriia-patched/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-> **⚠️ Академічний проект для курсової роботи з reverse engineering.**  
-> Призначений виключно для вивчення методів декомпіляції та модифікації Android-застосунків. Оригінальний APK є власністю МОН України. Автор не афілійований з МОН і не несе відповідальності за використання патченого застосунку. Використання на власний ризик.
+> **⚠️ DISCLAIMER:** Цей проект створено виключно в академічних цілях для курсової роботи з reverse engineering. Оригінальний застосунок є власністю МОН України. Автор не афілійований з МОН і не несе відповідальності за використання патченого APK. Використання — на власний ризик.
 
 ## Що зроблено
 
@@ -52,7 +51,7 @@ Reverse engineering дослідження APK `ua.gov.mriia.prod` — елек�
 
 Завантажити готовий APK — **[GitHub Releases](https://github.com/fan-world-me/mriia-patched/releases)**.
 
-APK зібраний з усіх split-файлів XAPK в один fat APK, вирівняний `zipalign` і підписаний власним ключем.
+APK зібраний з усіх split-файлів XAPK в один fat APK, вирівняний `zipalign` і підписаний власним ключем. Встановлюється як звичайний APK — жодних додаткових split-файлів не потрібно.
 
 ## Встановлення
 
@@ -113,6 +112,7 @@ apksigner sign --ks your.jks --ks-pass pass:PASSWORD \
 ```text
 .
 ├── ua.gov.mriia.patched.apk   # Готовий fat APK з усіма патчами
+├── LICENSE
 └── README.md
 ```
 
@@ -120,10 +120,12 @@ apksigner sign --ks your.jks --ks-pass pass:PASSWORD \
 
 Цей репозиторій створено виключно в академічних цілях у рамках курсової роботи з реверс-інжинірингу Android-застосунків.
 
-- Оригінальний застосунок «Мрія» є власністю Міністерства освіти і науки України. Автор не є афілійованим з МОН і не претендує на права на оригінальний код.
-- Патчений APK містить модифікований байткод оригінального застосунку. Розповсюдження здійснюється виключно з навчальною метою на умовах fair use для академічного дослідження.
-- Автор не несе відповідальності за будь-які наслідки використання патченого APK: втрату даних, блокування акаунту, несумісність з офіційними оновленнями тощо.
-- Не рекомендується використовувати патчений APK як основний застосунок для навчання.
+- Оригінальний застосунок «Мрія» (`ua.gov.mriia.prod`) є власністю Міністерства освіти і науки України.
+- Автор не афілійований з МОН України та не претендує на авторські права на оригінальний код.
+- Патчений APK містить модифікований байткод оригінального застосунку і розповсюджується виключно з навчальною метою.
+- Автор не несе відповідальності за будь-які наслідки використання патченого APK: втрату даних, блокування акаунту, порушення Terms of Service, несумісність з офіційними оновленнями тощо.
+- Не рекомендується використовувати патчений APK для реальних навчальних завдань у системі «Мрія».
+- Використання — на власний ризик.
 
 ---
 
